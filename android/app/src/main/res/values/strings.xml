@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jester Reprise</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="rules">RULES</string>
+    <string name="drop_clip">DROP CLIP</string>
+    <string name="flip">FLIP</string>
+    <string name="hint_with_count">HINT %1$d</string>
+
+    <string name="splash_title">JESTER REPRISE</string>
+    <string name="splash_subtitle">RAISING THE CURTAIN</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_tagline">SPLICE THE PERFECT PERFORMANCE</string>
+    <string name="menu_hint">MATCH POSE, PROP AND STAGE MARK</string>
+    <string name="menu_empty">THE STAGE IS EMPTY. TAKE THE FIRST CUT.</string>
+    <string name="best_score">BEST SCORE</string>
+    <string name="longest_chain">LONGEST CHAIN</string>
+
+    <string name="game_hint">CHOOSE A CLIP BELOW, THEN JOIN THE SEAM</string>
+    <string name="the_cut">THE CUT</string>
+    <string name="frame_last">LAST FRAME</string>
+    <string name="frame_next">NEXT FRAME</string>
+    <string name="pick_a_clip">PICK A CLIP FROM THE TRAY</string>
+    <string name="chip_pose">POSE</string>
+    <string name="chip_prop">PROP</string>
+    <string name="chip_mark">MARK</string>
+    <string name="applause">APPLAUSE</string>
+    <string name="score">SCORE</string>
+    <string name="clips">CLIPS</string>
+    <string name="applause_value">x%1$.1f</string>
+    <string name="cut_counter">CUT %1$d / %2$d</string>
+    <string name="act_one">ACT I · THE WARM-UP</string>
+    <string name="act_two">ACT II · THE COURT</string>
+    <string name="act_three">ACT III · THE REPRISE</string>
+
+    <string name="pose_bow">BOW</string>
+    <string name="pose_leap">LEAP</string>
+    <string name="pose_twirl">TWIRL</string>
+    <string name="pose_kneel">KNEEL</string>
+    <string name="prop_bells">BELLS</string>
+    <string name="prop_torch">TORCH</string>
+    <string name="prop_sceptre">SCEPTRE</string>
+    <string name="prop_bare">BARE</string>
+    <string name="mark_left">LEFT</string>
+    <string name="mark_centre">CENTRE</string>
+    <string name="mark_right">RIGHT</string>
+
+    <string name="curtain_call">CURTAIN CALL</string>
+    <string name="heckled_off">HECKLED OFF STAGE</string>
+    <string name="new_record">RECORD BROKEN</string>
+    <string name="cuts_joined">CUTS JOINED</string>
+    <string name="best_applause">BEST APPLAUSE</string>
+    <string name="act_bonus">ACT BONUS</string>
+    <string name="final_score">FINAL SCORE</string>
+    <string name="reason_pose">THE POSE DID NOT CARRY OVER</string>
+    <string name="reason_prop">THE PROP DID NOT CARRY OVER</string>
+    <string name="reason_mark">THE STAGE MARK DID NOT CARRY OVER</string>
+    <string name="reason_seam">THE SEAM WAS VISIBLE FROM THE STALLS</string>
+    <string name="reason_none">THE COURT ROSE FOR THE FINAL CUE</string>
+
+    <string name="rules_title">THE RULES OF THE REPRISE</string>
+    <string name="rule_one_title">READ THE CUT</string>
+    <string name="rule_one_body">THE LEFT FRAME IS WHERE THE LAST CLIP ENDS. THE RIGHT FRAME IS WHERE THE NEXT ONE RESUMES.</string>
+    <string name="rule_two_title">MATCH ALL THREE</string>
+    <string name="rule_two_body">POSE, PROP AND STAGE MARK MUST ALL SHOW A CHECK BEFORE A CLIP CAN JOIN.</string>
+    <string name="rule_three_title">MIND THE FUMBLES</string>
+    <string name="rule_three_body">THREE REJECTED JOINS END THE PERFORMANCE.</string>
+    <string name="rule_four_title">TURN THE REPRISE</string>
+    <string name="rule_four_body">FROM ACT III SOME CLIPS RUN IN REVERSE. THE SPOKEN CUE STAYS, ONLY THE ENDS SWAP.</string>
+    <string name="rules_valid">CLEAN SEAM</string>
+    <string name="rules_broken">BROKEN SEAM</string>
+
+    <string name="cd_leave_performance">LEAVE THE PERFORMANCE</string>
+    <string name="cd_recall_clip">RECALL THE LAST CLIP</string>
+    <string name="cd_emblem">THE JESTER EMBLEM</string>
+    <string name="cd_prop_cluster">A CLUSTER OF STAGE PROPS</string>
+    <string name="cd_jester_pose">THE JESTER ON THE BOARDS</string>
+    <string name="sd_fumbles_left">%1$d OF %2$d FUMBLES LEFT</string>
+    <string name="sd_matched">CARRIES OVER</string>
+    <string name="sd_missed">DOES NOT CARRY OVER</string>
+    <string name="sd_slot_filled">SLOT %1$d FILLED</string>
+    <string name="sd_slot_empty">SLOT %1$d EMPTY</string>
+    <string name="sd_clip_selected">CLIP SELECTED</string>
+    <string name="sd_clip_idle">CLIP IN THE TRAY</string>
+</resources>
